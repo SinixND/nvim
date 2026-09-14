@@ -1,0 +1,13 @@
+{
+    "name": "Nvim Snippets",
+    "contributes": {
+        "snippets": [
+            {
+                "language": [
+                    "all"
+                ],
+                "path": "./all.json"
+            }
+        ]
+    }
+}

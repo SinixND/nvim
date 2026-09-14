@@ -1,0 +1,4 @@
+-- vim.cmd [[packadd termdebug]]
+--
+-- vim.keymap.set('n', '<leader>dT', ':Termdebug<CR>', { desc = "Termdebug" })
+--

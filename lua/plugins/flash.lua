@@ -1,0 +1,27 @@
+return {
+    "https://github.com/folke/flash.nvim",
+    event = "VeryLazy",
+
+    opts = {
+        modes = {
+            search = {
+                enabled = false,
+            },
+            char = {
+                enabled = false,
+                autohide = true,
+                jump_labels = true,
+                multi_line = false,
+                jump = {
+                    register = false,
+                    autojump = false,
+                }
+            },
+        },
+    },
+
+    keys = {
+        { "s", mode = { "n", "x", "o" }, function() require("flash").jump() end,       desc = "Flash" },
+        { "S", mode = { "n", "x", "o" }, function() require("flash").treesitter() end, desc = "Flash Treesitter" },
+    },
+}

@@ -1,0 +1,18 @@
+return {
+    "igorlfs/nvim-dap-view",
+    opts = {
+        auto_toggle = true,
+    },
+
+    vim.keymap.set('n', '<leader>dv', ":DapViewToggle!<CR>", { desc = "Toggle UI" }),
+
+    vim.keymap.set('n', '<leader>dS', ":DapViewJump scopes<CR>", { desc = "View Scopes" }),
+
+    vim.keymap.set('n', '<leader>dE', ":DapViewJump exceptions<CR>", { desc = "View exeptions" }),
+
+    vim.keymap.set('n', '<leader>dB', ":DapViewJump breakpoints<CR>", { desc = "View Breakpoints" }),
+
+    vim.keymap.set('n', '<leader>dT', ":DapViewJump threads<CR>", { desc = "View Threads" }),
+
+    vim.keymap.set('n', '<leader>dR', ":DapViewJump repl<CR>", { desc = "View Repl" }),
+}
